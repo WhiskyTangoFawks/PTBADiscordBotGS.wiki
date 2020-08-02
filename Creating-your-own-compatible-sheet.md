@@ -23,7 +23,7 @@ If a cell is a boolean value (TRUE or FALSE, e.g. a checkbox), if TRUE, then the
 If move text has a single Roll +Stat listed, then when a player with that stat rolls the move, the bot will also use that stat, and apply the associated debility penalty if applicable
 
 ## Secondary Moves
-Playbook moves with modify basic moves can load the modified basic move into the playbook. To do so, simply add the basic move in parenthesis to the name of the secondary move
+Secondary moves are Playbook moves that change how a basic move works for a player (but not for other players). They are specified by adding the basic move in parenthese to the move name of the secondary move
 
 Example: Hard to Kill (Last Breath)
 
@@ -46,7 +46,7 @@ example
 basic_move
 basic_move=Hack And Slash;move_text=When you fight in melee or close quarters, roll +STR...
 
-#Resources
+# Resources
 Resources can be loaded from a sheet either as a list of booleans (check boxes), or as a single integer. A min and a max value can be specified for an integer resource
 
 Example: _resource=hp;min=0;max=20_
