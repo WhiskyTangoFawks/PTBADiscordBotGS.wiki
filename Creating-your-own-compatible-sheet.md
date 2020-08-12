@@ -16,6 +16,10 @@ The bot will read the entire sheet, and uses notes to decide what and how to loa
 | resource               | Specifies a cell (or multiple cells, if applied with teh same name more than once in a playbook) to be loaded as a resource. Cells are either a boolean or integer value |
 | default_dice=move_name | specifies dice to override default dice for a given move: e.g. Cell must contain dice notation.                                                                                                        |
 
+Notes can also include references to the values of other cells, by putting the the cell reference in square brackets.
+
+resource=hp;min=0;max=[G44]
+
 ## Loading Moves
 If no additional tags are supplied, a move will be loaded using the cell with the move note as the name, and the cell below as the move text.
 If a cell is a boolean value (TRUE or FALSE, e.g. a checkbox), if TRUE, then the loader continues to load the cell to the right, if FALSE, the loader stops loading the line and moves to the next. If the boolean cell is cell with the note, the move will only be loaded if TRUE.
