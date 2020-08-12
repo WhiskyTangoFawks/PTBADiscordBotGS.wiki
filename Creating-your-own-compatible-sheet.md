@@ -18,7 +18,7 @@ The bot will read the entire sheet, and uses notes to decide what and how to loa
 
 Notes can also include references to the values of other cells, by putting the the cell reference in square brackets.
 
-resource=hp;min=0;max=[G44]
+Example: resource=hp;min=0;max=[G44]
 
 ## Loading Moves
 If no additional tags are supplied, a move will be loaded using the cell with the move note as the name, and the cell below as the move text.
